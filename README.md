@@ -9,7 +9,7 @@ Search for any exoplanet, view its habitability score, see how it compares to Ea
 
 🧠 Why We Built This
 
-Thousands of exoplanets have been discovered — but most people never get to see what they mean.
+Thousands of exoplanets have been discovered ... but most people never get to see what they mean.
 We wanted to translate NASA’s data into curiosity, giving anyone the chance to ask:
 
 > “If not Earth… where else could we belong?”
@@ -53,7 +53,7 @@ Team HAMSSAZ – Iqra University (Hyderabad)
 
 📊 Basit – Data Processing & Backend
 
-🎤 Aly Naveed – Pitch & Presentation
+🎤 Aly Naveed – Pitch, Front-end, Back-end
 
 💡 AI-Enhanced Development
 
